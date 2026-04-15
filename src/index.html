@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'"
+    />
+    <meta
+      http-equiv="X-Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'"
+    />
+    <title>Electron</title>
+  </head>
+  <body>
+    <h1>Hello from Electron renderer!</h1>
+    <input id="input" type="text" />
+    <br />
+    <hr />
+    <button id="btn1">点击保存数据到磁盘</button>
+    <br />
+    <hr />
+    <button id="btn2">点击输出磁盘文件</button>
+    <script src="./render.js"></script>
+  </body>
+</html>
